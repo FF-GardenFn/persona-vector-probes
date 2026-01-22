@@ -1,7 +1,4 @@
-# TODO: Deeper Issues for Future Work
-
-Issues identified during review. Surface-level patches applied; these require deeper work.
-
+# TODO: 
 ---
 
 ## Completed Items (Fixed/Implemented)
@@ -20,30 +17,9 @@ Issues identified during review. Surface-level patches applied; these require de
 - [x] **12. BEC Metric Undefined**: Defined mathematically in `proposal.md`.
 - [x] **13. Documentation Consolidation**: Refactored `proposal.md` as master protocol; reduced redundancy in `README.md` and `limitations_and_mitigations.md`.
 
----
-
-## Remaining / Long-Term
-
-### 14. Empirical Execution
+- [ ] **14.Execution**:
 - Access to actual Persona Vector API (Anthropic/Chen et al.) required.
 - Current code is scaffold only.
 
 ---
 
-## Philosophical/Methodological Notes
-
-### From Paper Review (User Notes)
-
-**Key finding from literature:**
-- Persona vectors control *behavior*, not proven to access *phenomenology* (Chen et al., 2025)
-- Metacognition is functional, not necessarily experiential (Goldstein et al., 2025)
-- Hard problem remains unsolved; substrate arguments challenge possibility (Binder et al., Nature 2025)
-
-**Deductive conclusion from papers:**
-- D1: Vectors inform behavior, not necessarily phenomenology
-- D2: Metacognition as proxy, but insufficient for consciousness claims
-- D3: Uncertainty requires ethical prep (welfare considerations)
-- D4: Findings limit to proto-emergence at best
-
-**Recommendation:**
-This experiment is valuable as interpretability/behavioral probe, but should not overclaim re: consciousness. Frame as "behavioral proxies for phenomenological questions" rather than "solving hard problem."
